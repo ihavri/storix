@@ -1,14 +1,23 @@
 {
-  "name": "yourname/storix",
-  "description": "A modular story plugin for WordPress and WooCommerce.",
+  "name": "ihavri/storix",
+  "description": "Modular story plugin for WordPress.",
   "type": "wordpress-plugin",
   "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "ihavri"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
   "autoload": {
     "psr-4": {
       "Storix\\": "src/"
     }
   },
-  "require": {
-    "php": ">=7.4"
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
   }
 }

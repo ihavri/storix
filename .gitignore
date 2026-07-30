@@ -1,5 +1,7 @@
 /vendor/
-/node_modules/
-.idea/
+node_modules/
 .vscode/
+.idea/
 .DS_Store
+*.log
+.phpunit.result.cache

@@ -2,8 +2,15 @@
 
 namespace Storix\Core;
 
-class Plugin {
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+final class Plugin {
 	private static ?self $instance = null;
+
+	private function __construct() {
+	}
 
 	public static function instance(): self {
 		if ( null === self::$instance ) {
@@ -14,6 +21,14 @@ class Plugin {
 	}
 
 	public function boot(): void {
-		// Starter boot logic will go here.
+		$this->load_textdomain();
+	}
+
+	private function load_textdomain(): void {
+		load_plugin_textdomain(
+			'storix',
+			false,
+			dirname( STORIX_BASENAME ) . '/languages'
+		);
 	}
 }

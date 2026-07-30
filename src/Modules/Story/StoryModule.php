@@ -1,15 +1,24 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Storix\Modules\Story;
 
 if ( ! defined( 'ABSPATH' ) ) {
-	exit;
+    exit;
 }
 
-final class StoryModule {
-	public function register(): void {
-		$post_type = new PostType();
-
-		add_action( 'init', [ $post_type, 'register_post_type' ] );
-	}
+/**
+ * Story module registrar.
+ */
+final class StoryModule
+{
+    /**
+     * Registers all story module services.
+     */
+    public function register(): void
+    {
+        ( new PostType() )->register();
+        ( new ProductSearch() )->register();
+    }
 }

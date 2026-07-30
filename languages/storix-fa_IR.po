@@ -1,6 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Storix 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
@@ -19,10 +20,10 @@ msgid "Story"
 msgstr "استوری"
 
 msgid "Add New"
-msgstr "افزودن"
+msgstr "افزودن جدید"
 
 msgid "Add New Story"
-msgstr "افزودن استوری"
+msgstr "افزودن استوری جدید"
 
 msgid "New Story"
 msgstr "استوری جدید"
@@ -37,13 +38,13 @@ msgid "Search Stories"
 msgstr "جستجوی استوری‌ها"
 
 msgid "Parent Stories:"
-msgstr "استوری مادر:"
+msgstr "استوری‌های مادر:"
 
 msgid "No stories found."
-msgstr "هیچ استوری‌ای پیدا نشد."
+msgstr "هیچ استوری یافت نشد."
 
 msgid "No stories found in Trash."
-msgstr "هیچ استوری‌ای در زباله‌دان پیدا نشد."
+msgstr "هیچ استوری در زباله‌دان یافت نشد."
 
 msgid "Story Cover Image"
 msgstr "تصویر کاور استوری"
@@ -57,20 +58,77 @@ msgstr "حذف تصویر کاور استوری"
 msgid "Use as story cover image"
 msgstr "استفاده به عنوان تصویر کاور استوری"
 
-msgid "Story Archives"
-msgstr "بایگانی استوری‌ها"
+msgid "Story Title"
+msgstr "عنوان استوری"
 
-msgid "Insert into story"
-msgstr "درج در استوری"
+msgid "Author"
+msgstr "نویسنده"
 
-msgid "Uploaded to this story"
-msgstr "بارگذاری‌شده برای این استوری"
+msgid "Status"
+msgstr "وضعیت"
 
-msgid "Filter stories list"
-msgstr "فیلتر فهرست استوری‌ها"
+msgid "Created Date"
+msgstr "تاریخ ایجاد"
 
-msgid "Stories list navigation"
-msgstr "ناوبری فهرست استوری‌ها"
+msgid "Expiration Date"
+msgstr "تاریخ انقضا"
 
-msgid "Stories list"
-msgstr "فهرست استوری‌ها"
+msgid "Edit"
+msgstr "ویرایش"
+
+msgid "Unknown"
+msgstr "نامشخص"
+
+msgid "Story Configuration"
+msgstr "تنظیمات استوری"
+
+msgid "Select Media"
+msgstr "انتخاب رسانه"
+
+msgid "Use this media"
+msgstr "استفاده از این رسانه"
+
+msgid "Title"
+msgstr "عنوان"
+
+msgid "Use standard post title input above."
+msgstr "از فیلد عنوان اصلی وردپرس (بالای صفحه) استفاده کنید."
+
+msgid "Cover Image"
+msgstr "تصویر کاور"
+
+msgid "Story Type"
+msgstr "نوع استوری"
+
+msgid "Image"
+msgstr "تصویری"
+
+msgid "Video"
+msgstr "ویدیویی"
+
+msgid "Direct Video URL"
+msgstr "آدرس مستقیم ویدیو"
+
+msgid "Story Image"
+msgstr "تصویر استوری"
+
+msgid "Button Text"
+msgstr "متن دکمه"
+
+msgid "Button Link URL"
+msgstr "لینک دکمه"
+
+msgid "Link WooCommerce Product"
+msgstr "اتصال محصول ووکامرس"
+
+msgid "Search product name or SKU..."
+msgstr "نام محصول یا SKU را جستجو کنید..."
+
+msgid "No products found."
+msgstr "هیچ محصولی یافت نشد."
+
+msgid "Permission denied."
+msgstr "دسترسی غیرمجاز است."
+
+msgid "WooCommerce is not active."
+msgstr "ووکامرس فعال نیست."

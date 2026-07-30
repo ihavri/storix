@@ -2,6 +2,8 @@
 
 namespace Storix\Core;
 
+use Storix\Modules\Story\StoryModule;
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -22,6 +24,7 @@ final class Plugin {
 
 	public function boot(): void {
 		$this->load_textdomain();
+		$this->load_modules();
 	}
 
 	private function load_textdomain(): void {
@@ -30,5 +33,9 @@ final class Plugin {
 			false,
 			dirname( STORIX_BASENAME ) . '/languages'
 		);
+	}
+
+	private function load_modules(): void {
+		( new StoryModule() )->register();
 	}
 }

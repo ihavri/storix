@@ -2,40 +2,42 @@
 
 namespace Storix\Core;
 
-use Storix\Modules\Story\StoryModule;
+use Storix\Modules\Story\PostType;
 
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
+final class Plugin
+{
+    private static ?self $instance = null;
 
-final class Plugin {
-	private static ?self $instance = null;
+    private function __construct()
+    {
+    }
 
-	private function __construct() {
-	}
+    public static function instance(): self
+    {
+        if (null === self::$instance) {
+            self::$instance = new self();
+        }
 
-	public static function instance(): self {
-		if ( null === self::$instance ) {
-			self::$instance = new self();
-		}
+        return self::$instance;
+    }
 
-		return self::$instance;
-	}
+    public function boot(): void
+    {
+        add_action('init', [$this, 'load_textdomain']);
+        add_action('init', [$this, 'register_modules']);
+    }
 
-	public function boot(): void {
-		$this->load_textdomain();
-		$this->load_modules();
-	}
+    public function load_textdomain(): void
+    {
+        load_plugin_textdomain(
+            'storix',
+            false,
+            dirname(plugin_basename(STORIX_FILE)) . '/languages'
+        );
+    }
 
-	private function load_textdomain(): void {
-		load_plugin_textdomain(
-			'storix',
-			false,
-			dirname( STORIX_BASENAME ) . '/languages'
-		);
-	}
-
-	private function load_modules(): void {
-		( new StoryModule() )->register();
-	}
+    public function register_modules(): void
+    {
+        (new PostType())->register();
+    }
 }

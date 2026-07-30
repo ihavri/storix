@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Storix 1.0.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.9\n"
+
+msgid "Stories"
+msgstr "استوری‌ها"
+
+msgid "Story"
+msgstr "استوری"
+
+msgid "Add New"
+msgstr "افزودن"
+
+msgid "Add New Story"
+msgstr "افزودن استوری"
+
+msgid "New Story"
+msgstr "استوری جدید"
+
+msgid "Edit Story"
+msgstr "ویرایش استوری"
+
+msgid "View Story"
+msgstr "نمایش استوری"
+
+msgid "Search Stories"
+msgstr "جستجوی استوری‌ها"
+
+msgid "Parent Stories:"
+msgstr "استوری مادر:"
+
+msgid "No stories found."
+msgstr "هیچ استوری‌ای پیدا نشد."
+
+msgid "No stories found in Trash."
+msgstr "هیچ استوری‌ای در زباله‌دان پیدا نشد."
+
+msgid "Story Cover Image"
+msgstr "تصویر کاور استوری"
+
+msgid "Set story cover image"
+msgstr "تنظیم تصویر کاور استوری"
+
+msgid "Remove story cover image"
+msgstr "حذف تصویر کاور استوری"
+
+msgid "Use as story cover image"
+msgstr "استفاده به عنوان تصویر کاور استوری"
+
+msgid "Story Archives"
+msgstr "بایگانی استوری‌ها"
+
+msgid "Insert into story"
+msgstr "درج در استوری"
+
+msgid "Uploaded to this story"
+msgstr "بارگذاری‌شده برای این استوری"
+
+msgid "Filter stories list"
+msgstr "فیلتر فهرست استوری‌ها"
+
+msgid "Stories list navigation"
+msgstr "ناوبری فهرست استوری‌ها"
+
+msgid "Stories list"
+msgstr "فهرست استوری‌ها"

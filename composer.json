@@ -1,0 +1,14 @@
+{
+  "name": "yourname/storix",
+  "description": "A modular story plugin for WordPress and WooCommerce.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "autoload": {
+    "psr-4": {
+      "Storix\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=7.4"
+  }
+}

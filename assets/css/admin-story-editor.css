@@ -1,0 +1,263 @@
+.storix-editor-wrap {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 420px;
+	gap: 24px;
+	align-items: start;
+}
+
+.storix-editor-main {
+	min-width: 0;
+}
+
+.storix-editor-preview {
+	min-width: 0;
+}
+
+.storix-preview-box {
+	position: sticky;
+	top: 32px;
+}
+
+.storix-form-table th {
+	width: 180px;
+}
+
+.storix-form-table td .description {
+	margin-top: 6px;
+}
+
+.storix-media-control {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.storix-inline-preview {
+	margin-top: 10px;
+}
+
+.storix-inline-preview img {
+	display: block;
+	max-width: 160px;
+	height: auto;
+	border: 1px solid #dcdcde;
+	background: #fff;
+	padding: 2px;
+	box-sizing: border-box;
+}
+
+.storix-product-search-results {
+	margin-top: 8px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+	max-width: 460px;
+	max-height: 220px;
+	overflow-y: auto;
+}
+
+.storix-product-search-results[hidden] {
+	display: none !important;
+}
+
+.storix-product-search-item {
+	display: block;
+	width: 100%;
+	padding: 10px 12px;
+	border-bottom: 1px solid #f0f0f1;
+	background: #fff;
+	text-align: right;
+	cursor: pointer;
+	box-sizing: border-box;
+}
+
+.storix-product-search-item:last-child {
+	border-bottom: 0;
+}
+
+.storix-product-search-item:hover,
+.storix-product-search-item:focus {
+	background: #f6f7f7;
+	outline: none;
+}
+
+.storix-product-search-title {
+	display: block;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.storix-product-search-sku {
+	display: block;
+	margin-top: 2px;
+	color: #646970;
+	font-size: 12px;
+}
+
+.storix-selected-product {
+	display: inline-flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px 8px;
+	margin-top: 10px;
+	padding: 8px 10px;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+	color: #1d2327;
+}
+
+.storix-selected-product[hidden] {
+	display: none !important;
+}
+
+.storix-selected-product-label {
+	font-weight: 600;
+}
+
+.storix-preview-meta {
+	margin: 0 0 16px;
+	padding: 0;
+	list-style: none;
+}
+
+.storix-preview-meta li {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.storix-preview-meta li:last-child {
+	border-bottom: 0;
+}
+
+.storix-preview-device {
+	display: flex;
+	justify-content: center;
+}
+
+.storix-preview-screen {
+	position: relative;
+	width: 420px;
+	height: 740px;
+	overflow: hidden;
+	border: 1px solid #dcdcde;
+	border-radius: 24px;
+	background: #0f172a;
+}
+
+.storix-preview-header {
+	position: absolute;
+	top: 0;
+	right: 0;
+	left: 0;
+	z-index: 2;
+	padding: 14px;
+	background: linear-gradient(180deg, rgba(0, 0, 0, 0.48) 0%, rgba(0, 0, 0, 0) 100%);
+	color: #fff;
+}
+
+.storix-preview-header-main {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.storix-preview-avatar {
+	width: 28px;
+	height: 28px;
+	border-radius: 999px;
+	object-fit: cover;
+	flex: 0 0 auto;
+}
+
+.storix-preview-media {
+	width: 100%;
+	height: 100%;
+	background: #1d2327;
+}
+
+.storix-preview-media img,
+.storix-preview-media video {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.storix-preview-placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	color: #c3c4c7;
+	font-size: 13px;
+	background: #1d2327;
+}
+
+.storix-preview-footer {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 2;
+	padding: 14px;
+	background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.58) 100%);
+}
+
+.storix-preview-button.button {
+	min-height: 34px;
+	padding-inline: 14px;
+	border-radius: 999px;
+	text-decoration: none;
+}
+
+.storix-preview-button[hidden] {
+	display: none !important;
+}
+
+@media (max-width: 1280px) {
+	.storix-editor-wrap {
+		grid-template-columns: 1fr;
+	}
+
+	.storix-preview-box {
+		position: static;
+	}
+
+	.storix-preview-device {
+		justify-content: flex-start;
+	}
+}
+
+@media (max-width: 782px) {
+	.storix-form-table th,
+	.storix-form-table td {
+		display: block;
+		width: 100%;
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.storix-form-table th {
+		padding-bottom: 8px;
+	}
+
+	.storix-preview-screen {
+		width: 360px;
+		height: 635px;
+	}
+}
+
+@media (max-width: 480px) {
+	.storix-preview-screen {
+		width: 300px;
+		height: 530px;
+		border-radius: 20px;
+	}
+}

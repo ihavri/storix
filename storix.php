@@ -12,7 +12,7 @@
 declare(strict_types=1);
 
 if ( ! defined( 'ABSPATH' ) ) {
-    exit;
+	exit;
 }
 
 define( 'STORIX_VERSION', '1.0.0' );
@@ -21,9 +21,9 @@ define( 'STORIX_PATH', plugin_dir_path( STORIX_FILE ) );
 define( 'STORIX_URL', plugin_dir_url( STORIX_FILE ) );
 
 if ( file_exists( STORIX_PATH . 'vendor/autoload.php' ) ) {
-    require_once STORIX_PATH . 'vendor/autoload.php';
+	require_once STORIX_PATH . 'vendor/autoload.php';
 }
 
 if ( class_exists( 'Storix\Core\Plugin' ) ) {
-    \Storix\Core\Plugin::instance()->boot();
+	\Storix\Core\Plugin::instance()->boot();
 }
